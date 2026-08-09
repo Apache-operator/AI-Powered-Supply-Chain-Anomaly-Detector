@@ -1,0 +1,38 @@
+python-dotenv==1.0.1
+
+# SAP connectivity
+pyrfc==3.3.1
+requests==2.32.3
+requests-oauthlib==2.0.0
+
+# Data handling
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==16.1.0
+
+# Modeling / anomaly detection
+scikit-learn==1.5.1
+xgboost==2.1.0
+tensorflow==2.16.2
+prophet==1.1.5
+joblib==1.4.2
+
+# Scheduling / pipeline orchestration
+apscheduler==3.10.4
+
+# Alerting
+slack-sdk==3.31.0
+
+# LLM-based root cause analysis
+anthropic==0.69.0
+
+# API layer
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# Logging / utils
+loguru==0.7.2
+pydantic==2.8.2
+
+# Testing
+pytest==8.3.2
